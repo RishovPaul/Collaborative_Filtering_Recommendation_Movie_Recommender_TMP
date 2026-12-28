@@ -1,0 +1,2 @@
+# Collaborative_Filtering_Recommendation_Movie_Recommender_TMP
+Movie recommender using collaborative filtering on 100,000 ratings from 943 users and 1,682 movies. Compares SVD, ALS and baseline models on hidden ratings. Sparse SVD gives the best top-10 list (Precision@10: 0.261), about twice as good as popular movies. Also finds similar movies and serves new users. Built with Python and Scikit-learn.
